@@ -53,11 +53,12 @@ transcripts travel over that connection.
    word 2** and try a spoken question. The existing pipeline can stay on
    **Assistant 1**.
 
-Home Assistant retains the same Robin chat for follow-ups within an Assist
-conversation. Voice chats are visible to signed-in family members, and commands
-run with Robin’s configured tool access. The tablet is a shared device, so
-voice turns carry no Discord identity. With local speech engines, only the
-transcribed text goes to Robin for Codex processing.
+The Family Agent runtime groups Assist requests into one Robin chat per day
+using the Discord chat timezone. Signed-in family members can find these chats
+using **Show all chats** in the web sidebar. Commands run with Robin’s
+configured tool access. The tablet is a shared device, so voice turns carry no
+Discord identity. With local speech engines, only the transcribed text goes to
+Robin for Codex processing.
 
 If Robin is taking longer than 25 seconds, Assist returns a short timeout
 message. A turn that has started can finish in the web chat. The runtime drops

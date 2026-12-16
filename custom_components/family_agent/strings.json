@@ -1,0 +1,31 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect to Robin",
+        "description": "Enter the local Family Agent Assist URL and its separate Assist token.",
+        "data": {
+          "url": "Assist URL",
+          "token": "Assist token"
+        }
+      },
+      "reconfigure": {
+        "title": "Update the Robin connection",
+        "description": "Enter the local Assist URL and token.",
+        "data": {
+          "url": "Assist URL",
+          "token": "Assist token"
+        }
+      }
+    },
+    "error": {
+      "invalid_url": "Enter an HTTP or HTTPS address without a path.",
+      "invalid_auth": "The Assist listener rejected the token.",
+      "cannot_connect": "Could not reach the Family Agent Assist listener."
+    },
+    "abort": {
+      "already_configured": "Family Agent is already configured.",
+      "reconfigure_successful": "Connection updated."
+    }
+  }
+}

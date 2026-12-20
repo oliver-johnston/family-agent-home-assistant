@@ -64,6 +64,16 @@ If Robin is taking longer than 25 seconds, Assist returns a short timeout
 message. A turn that has started can finish in the web chat. The runtime drops
 a turn that is still queued at that point.
 
+## Speech for Robin's web chat
+
+The integration exposes dedicated speech recognition and playback endpoints
+using the Robin Assist pipeline's configured STT and TTS engines and voice.
+Enable the runtime's `compose.voice.yaml` overlay and set `VOICE_HA_URL` to
+the Home Assistant LAN origin. The speech endpoints use the same dedicated
+`ASSIST_TOKEN` and accept streamed 16 kHz mono PCM or text for synthesis.
+The browser sends only audio to the Robin runtime, which forwards it to the
+configured speech provider. No Home Assistant access token is required.
+
 ## Compatibility
 
 The integration uses Home Assistant’s conversation entity API. The initial
